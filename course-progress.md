@@ -1,90 +1,67 @@
 # TypeScript Course Progress
 
-## Environment
-- OS: Linux Mint
-- Editor: VS Code 1.150.0
-- Node.js: v24.19.0
-- npm: 12.2.1
-- TypeScript: 7.0.2 (local project installation)
+**Student background:** Experienced Java backend developer learning TypeScript and Node.js fundamentals.
+
+**Environment:**
+- Linux Mint
+- VS Code
+- Node.js v24.19.0
+- npm 12.2.1
+- TypeScript 7.0.2
 - Project: `typescript-course`
-- Compiler configuration: `src/` → `dist/`
-- Git repository: `lanceshaw25/typescript-course`
+- Compilation: `npx tsc`
+- Execution: `node dist/<filename>.js`
 
 ## Completed Lessons
 
 ### Lesson 1 — Introduction and Setup
-- TypeScript and its relationship to JavaScript.
-- Compilation versus runtime execution.
-- Node.js runs generated JavaScript.
-- npm and TypeScript project setup.
-- `tsconfig.json`, `src/`, and `dist/`.
-- `.gitignore`.
-- Created and compiled an `add()` function.
-- Tested an invalid string argument and observed JavaScript runtime concatenation (`510`).
-- Learned that TypeScript can emit JavaScript despite compilation errors by default.
+- TypeScript is a superset of JavaScript.
+- TypeScript compiles to JavaScript; Node.js executes JavaScript.
+- Set up npm, TypeScript, `tsconfig.json`, `src/`, and `dist/`.
+- Observed that TypeScript can emit JavaScript even when type errors exist.
 
 ### Lesson 2 — Variables and Basic Types
 - `let` and `const`.
-- `number`, `string`, and `boolean`.
-- Reassignment versus constant bindings.
-- Mutable object properties on a `const` reference.
-- Correctly compared TypeScript `const` with Java's `final` reference.
+- Basic types: `number`, `string`, and `boolean`.
+- Difference between reassigning a variable and modifying an object's properties.
+- Compared `const` with Java's `final`.
 
-### Lesson 3 — Type Inference vs. Explicit Type Annotations
-- Inferred types from initial values.
-- Primitive type inference with `let`.
-- Literal types with primitive `const` declarations.
-- Type inference versus dynamic typing.
-- Mutable object properties versus constant references.
-- Semicolons are optional, but this course uses them consistently.
-- Created `src/inference.ts`.
-- Ran `npx tsc` and received the expected errors for invalid assignments.
-- Correctly explained why object properties can change while a `const` reference cannot be reassigned.
+### Lesson 3 — Type Inference vs. Explicit Annotations
+- TypeScript infers types from initial values.
+- Explicit annotations are useful when inference isn't sufficient or when documenting intent.
+- Understood that TypeScript remains statically checked even when types are inferred.
 
 ### Lesson 4 — Functions, Parameters, and Return Types
-- Function declarations and parameter type annotations.
-- Explicit return types and inferred return types.
-- Compile-time checking of function arguments and return values.
-- Created `calculateArea(width, height)`.
-- Successfully compiled and ran the function.
-- Removed the explicit return type and confirmed TypeScript inferred `number`.
-- Changed the return expression to string concatenation and confirmed TypeScript inferred `string`.
-- Correctly understood that inference changes with the returned expression.
+- Parameter types and return types.
+- TypeScript can infer function return types.
+- Observed how changing a function's return expression changes its inferred return type.
+- Distinguished compile-time errors from JavaScript runtime behavior.
 
 ### Lesson 5 — Arrays and Tuples
-- Typed arrays (`number[]`).
-- Array indexing and `.length`.
-- Adding elements with `push()`.
-- Compile-time checking of array element types.
-- Tuple declarations (`[string, number]`).
-- Position-specific tuple types.
-- Union arrays (`(string | number)[]`).
+- Typed arrays using `number[]`.
+- Array operations such as `push()` and `.length`.
+- Tuples use fixed positions with specific types, such as `[string, number]`.
+- Compared tuples with arrays that allow multiple types.
 
-Exercise:
-- Created `src/arrays.ts`.
-- Successfully added and modified numeric array elements.
-- Correctly identified the error when attempting to add a string to a number array.
-- Created and modified a name/age tuple.
-- Correctly identified the invalid assignment to the tuple's name position.
-- Explained the difference between tuples and union arrays.
+### Lesson 6 — Objects, Interfaces, and Type Aliases
+- Inline object types describe an object's expected properties.
+- Interfaces provide reusable object contracts.
+- Type aliases can also describe object shapes.
+- Interfaces reduce repetition and improve consistency.
+- TypeScript interfaces and type annotations disappear during compilation.
+- JavaScript objects and their properties remain at runtime.
+- Successfully created and compiled a `Product` interface example.
 
-Performance: Successfully completed exercises and demonstrated understanding.
+## Current Progress
+
+**6 of 36 lessons completed (16.7%).**
 
 ## Next Lesson
 
-### Lesson 6 — Objects, Interfaces, and Type Aliases
+**Lesson 7 — Optional Properties and Union Types**
 
-Planned topics:
-- Object type annotations.
-- Defining interfaces.
-- Defining type aliases.
-- Reusing object shapes.
-- Comparing TypeScript interfaces with Java classes and interfaces.
-
-## Learning Preferences
-- Teach one lesson at a time.
-- Use Java comparisons where helpful.
-- Keep examples and exercises small.
-- Prefer hints and incremental guidance over complete solutions.
-- Don't rush ahead to React or large projects.
-- Distinguish TypeScript compile-time behavior from JavaScript runtime behavior.
+Topics:
+- Optional properties (`?`)
+- Union types (`string | number`)
+- Handling values that can have more than one type
+- Initial introduction to narrowing types
